@@ -1,0 +1,190 @@
+.con-black {
+    height: 50px;
+    background-color: rgb(64, 64, 64);
+    margin-bottom: 3rem;
+}
+
+body {
+  background: #363535 !important;
+  color: rgb(225, 224, 224) !important;
+}
+
+.btn-neumorphism {
+  background-color: #363535;
+  border: none;
+  border-radius: 10px !important;
+  color: #fff;
+  padding: 12px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 2px 2px 8px #000000, -1px -1px 5px rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-neumorphism:hover {
+  box-shadow: inset 3px 3px 5px rgb(0, 0, 0),
+    inset -2px -2px 8px rgba(255, 255, 255, 0.3);
+}
+
+.btn-neumorphism.active {
+  box-shadow: inset 5px 5px 5px #1c1b1b,
+              inset -3px -3px 8px rgba(255, 255, 255, 0.3);
+}
+
+.list-group-item:hover {
+  background-color: #d9d9d9;
+  cursor: pointer;
+  border: none;
+}
+
+.list-group a {
+  text-decoration: none;
+  /* color: #d51a1a; */
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  display: block;
+  /* background-color: #f8f9fa; */
+  margin-bottom: 10px;
+}
+
+.list-group a {
+  background-color: rgb(91, 91, 91);
+}
+  
+  .list-group a:hover {
+    background-color: #e9ecef;
+  }
+  
+  #videoElement {
+
+    max-height: calc(100vh - 200px);
+    width: 100%;
+    object-fit: cover;
+  }
+
+  video {
+    background: none !important;
+  }
+
+  .video-container {
+    background: none !important;
+  }
+
+
+  /* prompts  */
+
+  /* Container für die Prompt-Box */
+.prompt-box {
+    background-color: #323232;
+    border-radius: 10px;
+    padding: 15px;
+    color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 250px;
+    height: auto;
+  }
+  
+  /* Statische Textanzeige */
+  .prompt-content {
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+    font-family: Arial, sans-serif;
+    max-height: 150px;
+    overflow-y: auto; /* Scrollbar bei Bedarf */
+    padding: 10px;
+    box-sizing: border-box;
+    /* white-space: pre-wrap; Umbrüche und Leerzeichen beachten */
+  }
+  
+  /* Zeichenzähler */
+  .char-counter {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+    color: #bbbbbb;
+  }
+  
+
+  /* bottom-bar  */
+
+  /* Untenleiste */
+.bottom-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1e1e1e;
+    padding: 10px 20px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+  }
+  
+  /* Fortschrittsbalken */
+  .progress-bar {
+    width: calc(100% - 60px);
+    height: 5px;
+    background: #555;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 0 10px;
+    flex-grow: 1;
+  }
+
+  .play-controls {
+    display: flex;
+    align-items: center;
+    flex: 1;
+  }
+
+  .video-rating {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  
+  .progress-bar::-webkit-slider-thumb {
+    width: 10px;
+    height: 10px;
+    background: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .play-controls span {
+    font-size: 14px;
+  }
+  
+  .video-rating button {
+    font-size: 14px;
+  }
+  
+
+  /********  player und bottom bar nur anzeiegen wenn ein video abgespielt wird ******/
+#videoElement {
+  display: none;
+}
+
+.bottom-bar {
+  display: none;
+}
+
+
+
+/* Stil für den aktiven Filter-Button */
+button.active.lang {
+  /* background-color: #007bff !important;  */
+  color: white !important; 
+  border: 1px solid #000000; /* Passende Randfarbe */
+}
+button.active.genre {
+  /* background-color: #007bff !important;  */
+  color: black !important; 
+  border: 1px solid #000000; /* Passende Randfarbe */
+}
